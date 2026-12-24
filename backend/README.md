@@ -43,11 +43,11 @@ backend/
 ├── app/
 │   ├── __init__.py
 │   ├── main.py
-│   ├── routers/ -> API 경로
-│   ├── schemas/ -> 데이터 검증
-│   ├── services/ -> 핵심 처리 로직
-│   └── core/ -> 환경 설정
-├── tests/ -> 테스트 코드
+│   ├── routers/
+│   ├── schemas/
+│   ├── services/
+│   └── core/
+├── tests/
 ├── .venv/
 ├── .gitignore
 ├── requirements.txt
@@ -84,7 +84,3 @@ API 연동을 위한 기본 개발 환경을 구축하였다.
 - [ ] 테스트 데이터 기반 API 검증
 
 ---
-
-**Development Status: Completed**
-**Week: 01 / 10**
-**Part: Backend**
