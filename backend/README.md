@@ -39,19 +39,21 @@
 
 ## 4. 프로젝트 구조
 
+```text
 backend/
 ├── app/
 │   ├── __init__.py
 │   ├── main.py
-│   ├── routers/
-│   ├── schemas/
-│   ├── services/
-│   └── core/
-├── tests/
+│   ├── routers/ -> API 경로
+│   ├── schemas/ -> 데이터 검증
+│   ├── services/ -> 핵심 처리 로직
+│   └── core/ -> 환경 설정
+├── tests/ -> 테스트 코드
 ├── .venv/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
 
 ## 5. 테스트 결과
 
